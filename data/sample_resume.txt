@@ -1,0 +1,19 @@
+Akshay Kumar
+Frontend Developer
+
+Summary
+Frontend-focused developer with experience building responsive web apps using React, JavaScript, HTML, CSS, and REST APIs. Comfortable with Git, debugging, and shipping small full-stack features.
+
+Skills
+React, JavaScript, HTML, CSS, Git, REST APIs, Flask, Python, responsive design
+
+Projects
+Resume Analyzer
+- Built a React and Flask application for uploading resumes and comparing them against job descriptions.
+- Added keyword matching, scoring, and suggestions for missing skills.
+
+Portfolio Website
+- Created a mobile-friendly personal site with reusable UI sections and responsive layouts.
+
+Education
+Bachelor of Computer Applications

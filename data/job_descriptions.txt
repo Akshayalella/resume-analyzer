@@ -1,0 +1,8 @@
+Frontend Developer
+Required skills: React, JavaScript, HTML, CSS, REST APIs, Git, responsive design.
+
+Backend Python Developer
+Required skills: Python, Flask, API development, SQL, Git, debugging, testing.
+
+Full Stack Intern
+Required skills: React, Python, Flask, JavaScript, teamwork, problem solving, GitHub.
